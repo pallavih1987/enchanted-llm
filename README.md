@@ -62,3 +62,4 @@ Name every session the moment you open it. I don't mean later, I mean before the
 Enchanted Llm is a desktop client that connects to Ollama on Windows. Ollama is a separate project and its own trademark. Model names, availability, and behaviour belong to the model authors and may change independently of this app.
 
 <!-- m:00a50662e7 -->
+
